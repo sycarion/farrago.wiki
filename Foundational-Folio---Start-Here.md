@@ -1,6 +1,9 @@
-Welcome to the Farrago wiki!
+Here is the Table of Contents and first paragraphs for the Foundational Folio. 
 
-Here is the Table of Contents and first paragraphs for the Foundational Folio. Other books are: [Possibilities for Players](https://github.com/sycarion/farrago/wiki/Possibilties-for-Players), [Advice for Adjudicators](https://github.com/sycarion/farrago/wiki/Advice-for-Adjudicators), and [Encounters for Explorers](https://github.com/sycarion/farrago/wiki/Encounters-for-Explorers)
+Other books are: 
+* [Possibilities for Players](https://github.com/sycarion/farrago/wiki/Possibilties-for-Players)
+* [Advice for Adjudicators](https://github.com/sycarion/farrago/wiki/Advice-for-Adjudicators)
+* [Encounters for Explorers](https://github.com/sycarion/farrago/wiki/Encounters-for-Explorers)
 
 ## Introduction
 This book contains only the basic rules to play Farrago. The intended audience are those familiar with role playing games in general. It is also intended for players and adjudicators familiar with Farrago.
